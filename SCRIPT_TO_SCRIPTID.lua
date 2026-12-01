@@ -4,4 +4,5 @@ return {
   ["BrainrotEvolution"] = "d7328f57552af53de601769cdf086e78",
   ["BreakAndStealEgg"] = "a50da35f645de04361049655b8133768",
   ["RideAPet"] = "39653bb85b2d385db98979549fc4d172",
+  ["TapSimReborn"] = "a50da35f645de04361049655b8133768",
 }
