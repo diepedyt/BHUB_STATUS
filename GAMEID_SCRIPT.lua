@@ -4,4 +4,5 @@ return {
     [10502841145] = "AnimeAstral",
     [7332711118] = "BrainrotEvolution",
     [10765288803] = "BreakAndStealEgg",
+    [10629695169] = "TapSimReborn",
 }
