@@ -4,6 +4,7 @@ return {
   ["BrainrotEvolution"] = false,
   ["BreakAndStealEgg"] = false,
   ["RideAPet"] = false,
+  ["TapSimReborn"] = false,
   ["V2"] = false,
   ["acs"] = false,
 }
