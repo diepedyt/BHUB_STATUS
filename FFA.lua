@@ -3,9 +3,9 @@ return {
   ["AnimeChampionsX"] = false,
   ["AnimeDice"] = true,
   ["BrainrotEvolution"] = false,
-  ["BreakAndStealEgg"] = false,
+  ["BreakAndStealEgg"] = true,
   ["RideAPet"] = true,
-  ["TapSimReborn"] = false,
+  ["TapSimReborn"] = true,
   ["V2"] = false,
   ["acs"] = false,
 }
