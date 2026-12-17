@@ -1,10 +1,10 @@
 return {
-  ["AnimeAstral"] = false,
+  ["AnimeAstral"] = true,
   ["AnimeChampionsX"] = false,
-  ["AnimeDice"] = false,
+  ["AnimeDice"] = true,
   ["BrainrotEvolution"] = false,
   ["BreakAndStealEgg"] = false,
-  ["RideAPet"] = false,
+  ["RideAPet"] = true,
   ["TapSimReborn"] = false,
   ["V2"] = false,
   ["acs"] = false,
