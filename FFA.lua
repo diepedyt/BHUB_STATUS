@@ -1,5 +1,6 @@
 return {
   ["AnimeAstral"] = false,
+  ["AnimeChampionsX"] = false,
   ["AnimeDice"] = false,
   ["BrainrotEvolution"] = false,
   ["BreakAndStealEgg"] = false,
