@@ -5,4 +5,5 @@ return {
     [7332711118] = "BrainrotEvolution",
     [10765288803] = "BreakAndStealEgg",
     [10629695169] = "TapSimReborn",
+    [10778033190] = "AnimeChampionsX",
 }
